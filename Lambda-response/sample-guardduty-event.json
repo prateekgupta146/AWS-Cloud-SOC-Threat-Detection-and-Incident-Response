@@ -1,0 +1,27 @@
+{
+  "version": "0",
+  "id": "sample-event-001",
+  "detail-type": "GuardDuty Finding",
+  "source": "aws.guardduty",
+  "account": "123456789012",
+  "time": "2026-12-25T10:00:00Z",
+  "region": "ap-south-1",
+  "resources": [],
+  "detail": {
+    "accountId": "123456789012",
+    "arn": "arn:aws:guardduty:ap-south-1:123456789012:detector/sample/finding/sample",
+    "createdAt": "2026-12-25T10:00:00Z",
+    "description": "Illustrative suspicious activity detected for testing.",
+    "id": "sample-finding-001",
+    "region": "ap-south-1",
+    "severity": 8.0,
+    "type": "UnauthorizedAccess:IAMUser/ConsoleLoginSuccess.B",
+    "resource": {
+      "resourceType": "AccessKey",
+      "accessKeyDetails": {
+        "userName": "soc-test-user",
+        "accessKeyId": "EXAMPLEKEY123456789"
+      }
+    }
+  }
+}
