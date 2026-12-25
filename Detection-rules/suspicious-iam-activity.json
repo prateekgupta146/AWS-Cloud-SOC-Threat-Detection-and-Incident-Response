@@ -1,0 +1,26 @@
+{
+  "source": [
+    "aws.iam"
+  ],
+  "detail-type": [
+    "AWS API Call via CloudTrail"
+  ],
+  "detail": {
+    "eventSource": [
+      "iam.amazonaws.com"
+    ],
+    "eventName": [
+      "CreateAccessKey",
+      "CreateLoginProfile",
+      "UpdateLoginProfile",
+      "AttachUserPolicy",
+      "PutUserPolicy",
+      "AttachRolePolicy",
+      "PutRolePolicy",
+      "CreatePolicyVersion",
+      "SetDefaultPolicyVersion",
+      "AddUserToGroup",
+      "UpdateAssumeRolePolicy"
+    ]
+  }
+}
